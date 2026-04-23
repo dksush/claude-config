@@ -3,6 +3,7 @@
 !.gitignore
 !CLAUDE.md
 !SPEC.md
+!README.md
 
 # agents
 !agents/
