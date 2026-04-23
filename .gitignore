@@ -2,6 +2,7 @@
 *
 !.gitignore
 !CLAUDE.md
+!SPEC.md
 
 # agents
 !agents/
@@ -18,3 +19,27 @@
 # config
 !config/
 !config/models.md
+
+# rules
+!rules/
+!rules/*.md
+
+# skills (2-layer)
+!skills/
+!skills/*/
+!skills/**/
+!skills/**/*.md
+
+# protocols
+!protocols/
+!protocols/*.md
+
+# hooks
+!hooks/
+!hooks/*.ts
+
+# hud
+!hud.ts
+
+# settings (no secrets)
+!settings.json
